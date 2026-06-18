@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Register Doctor";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-body p-4">
+                    <h3 class="text-center mb-4">Dental Clinic</h3>
+                    <h5 class="text-center mb-4">Register Doctor</h5>
+
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger">@ViewBag.Error</div>
+                    }
+
+                    <form method="post">
+                        <div class="mb-3">
+                            <label>Full Name</label>
+                            <input type="text" name="FullName" class="form-control" required />
+                        </div>
+                        <div class="mb-3">
+                            <label>Email</label>
+                            <input type="email" name="Email" class="form-control" required />
+                        </div>
+                        <div class="mb-3">
+                            <label>Phone</label>
+                            <input type="text" name="Phone" class="form-control" required />
+                        </div>
+                        <div class="mb-3">
+                            <label>Password</label>
+                            <input type="password" name="Password" class="form-control" required />
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Register as Doctor</button>
+                    </form>
+
+                    <div class="text-center mt-3">
+                        <a href="/Account/Login">Already have an account? Login</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
